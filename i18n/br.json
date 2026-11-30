@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"Ar choler",
 			"Dishual",
 			"Fohanno",
 			"Huñvreüs",
@@ -11,6 +12,7 @@
 	"globalprefs-set-local-exception": "Spisaat un nemedenn lec’hel d’ar [[Special:GlobalPreferences#$1|penndibab hollek]]-mañ.",
 	"globalprefs-has-local-exception": "Un [[Special:Preferences#$1|nemedenn lec’hel er wiki-mañ]] ez eus d’ar penndibab hollek-mañ.",
 	"tooltip-globalprefs-check-label": "Lakaat ar penndibab-mañ hollek",
+	"tooltip-globalprefs-check-label-auto": "Bedel atav e vez an arventenn-mañ.",
 	"globalprefs-error-header": "Fazi",
 	"globalprefs-notglobal": "Ho kont n’eo ket ur gont hollek ha ne c’hall ket spisaat penndibaboù hollek.",
 	"globalpreferences": "Penndibaboù hollek",
