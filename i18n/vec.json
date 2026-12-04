@@ -1,13 +1,23 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
+	"globalprefs-desc": "Permete a łe utense de inpostar preferense globałi",
 	"globalprefs-set-local-exception": "Definisi na eçesion locałe par sta [[Special:GlobalPreferences#$1|prefarensa globałe]].",
+	"globalprefs-has-local-exception": "Sta preferensa globałe ła ga na [[Special:Preferences#$1|ecesion łocałe su sta wiki]].",
+	"tooltip-globalprefs-check-label": "Rendi globałe sta inpostasion",
+	"tooltip-globalprefs-check-label-auto": "Sta inpostasion ła xe senpre globałe",
+	"globalprefs-error-header": "Eror",
+	"globalprefs-notglobal": "El to account no'l xe globałe e no'l pol inpostar preferense globałi.",
 	"globalpreferences": "Prefarense globałi",
 	"globalprefs-info-label": "Prefarense globałi:",
 	"globalprefs-info-link": "Definisi łe prefarense globałi",
 	"globalprefs-info-help": "Łe prefarense inpostae co ła pàjina de łe prefarense globałi łe njierà inplegae so tute łe Wiki.",
+	"globalprefs-reset-intro": "Ti pol doparar sta pàjina par dexativar tute łe preferense globałi su tute łe wiki e tornar a łe to preferense łocałi. Questo no'l canbia gnanca na preferensa łocałe de łe wiki. Sta oparasion no ła pol èsar anułada.",
+	"globalprefs-restoreprefs": "Cava tute łe preferense globałi (in tute łe sesion)",
+	"globalprefs-select-all": "Ativa o dexativa tute łe casełe de sełesion",
 	"globalprefs-col-header": "Rendi globałi łe prefarense definie soto"
 }
