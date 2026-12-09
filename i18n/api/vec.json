@@ -1,8 +1,33 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
-	"apihelp-query+globalpreferences-paramvalue-prop-preferences": "Prefarense globałi."
+	"apihelp-globalpreferences-summary": "Canbia łe preferense globałi de l'utensa corente.",
+	"apihelp-globalpreferences-extended-description": "Soło łe preferense registràe par ła wiki corente łe pol èsar canbiàe łocalmente.",
+	"apihelp-globalpreferences-param-reset": "Reprìstina łe preferense globałi. Cava tute łe preferense globałi o, in base al vałor del paràmetro <code>resetkinds</code>, soło serti tipi, che no i sarà pì globałi.",
+	"apihelp-globalpreferences-param-resetkinds": "Lista dei tipi de preferense da repristinar co l'opsion <var>reset</var> xe inpostada.",
+	"apihelp-globalpreferences-param-change": "Lista dei canbiamenti, inte'l formato name=value (par exenpio skin=vector). Se no vien fornìo gnanca un vałor (gnanca el segno de uguałe), par exenpio preferencename|otherpreference|..., ła preferensa no ła sarà pì globałe. Se un vałor fornìo el contien el caràtere de bara verticałe (<kbd>|</kbd>), dopara el [[Special:ApiHelp/main#main/datatypes|separador alternativo par pì vałori]] parché el funsione coretamente.",
+	"apihelp-globalpreferences-param-optionname": "El nome de ła preferensa da inpostar al vałor fornìo da <var>optionvalue</var>.",
+	"apihelp-globalpreferences-param-optionvalue": "El vałor de ła preferensa spesifegada da <var>optionname</var>.",
+	"apihelp-globalpreferences-example-reset-one": "Fa in modo che na soła preferensa no ła sia pì globałe.",
+	"apihelp-globalpreferences-example-reset": "Fa in modo che gnanca na preferensa ła sia globałe.",
+	"apihelp-globalpreferences-example-change": "Canbia łe preferense <kbd>skin</kbd> e <kbd>hideminor</kbd>.",
+	"apihelp-query+globalpreferences-summary": "Recupera łe preferense globałi de l'utensa corente.",
+	"apihelp-query+globalpreferences-extended-description": "El pol recupear sia łe preferense globałi sia łe so ecesion łocałi.",
+	"apihelp-query+globalpreferences-param-prop": "Cuałe preferense includar:",
+	"apihelp-query+globalpreferences-paramvalue-prop-preferences": "Prefarense globałi.",
+	"apihelp-query+globalpreferences-paramvalue-prop-localoverrides": "Ecesion łocałi de łe preferense globałi.",
+	"apierror-globalpreferences-notglobalized": "L'utensa corente no ła ga un account globałe.",
+	"apihelp-globalpreferenceoverrides-summary": "Canbia łe ecesion łocałi de łe preferense globałi de l'utensa corente.",
+	"apihelp-globalpreferenceoverrides-extended-description": "I vałori globałi de łe preferense interesàe i vegnarà ignorà.",
+	"apihelp-globalpreferenceoverrides-param-reset": "Reprìstina łe ecesion łocałi. Cava tute łe ecesion łocałi o, in base al vałor del paràmetro <code>resetkinds</code>, soło serti tipi e łe fa tornar globałi.",
+	"apihelp-globalpreferenceoverrides-param-resetkinds": "Lista dei tipi de ecesion da repristinar co l'opsion <var>reset</var> xe inpostada.",
+	"apihelp-globalpreferenceoverrides-param-change": "Lista dei canbiamenti, inte'l formato name=value (par exenpio skin=vector). Se no vien fornìo gnanca un vałor (gnanca el segno de uguałe), par exenpio preferencename|otherpreference|..., l'ecesion ła vegnarà cavada. Se un vałor fornìo el contien el caràtere de bara verticałe (<kbd>|</kbd>), dopara el [[Special:ApiHelp/main#main/datatypes|separador alternativo par pì vałori]] parché el funsione coretamente.",
+	"apihelp-globalpreferenceoverrides-param-optionname": "El nome de l'ecesion da inpostar al vałor fornìo da <var>optionvalue</var>.",
+	"apihelp-globalpreferenceoverrides-param-optionvalue": "El vałor de l'ecesion spesifegada da <var>optionname</var>.",
+	"apihelp-globalpreferenceoverrides-example-reset": "Cava tute łe ecesion łocałi.",
+	"apihelp-globalpreferenceoverrides-example-change": "Inposta o canbia łe ecesion par łe preferense <kbd>skin</kbd> e <kbd>hideminor</kbd>."
 }
