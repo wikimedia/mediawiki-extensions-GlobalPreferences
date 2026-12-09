@@ -3,6 +3,7 @@
 		"authors": [
 			"Andriykopanytsia",
 			"Piramidion",
+			"Repakr",
 			"Ата"
 		]
 	},
@@ -10,6 +11,7 @@
 	"globalprefs-set-local-exception": "Встановити локальний виняток для цього [[Special:GlobalPreferences#$1|глобального налаштування]].",
 	"globalprefs-has-local-exception": "Це глобальне налаштування має [[Special:Preferences#$1|локальний виняток у цій вікі]].",
 	"tooltip-globalprefs-check-label": "Зробити це налаштування глобальним",
+	"tooltip-globalprefs-check-label-auto": "Це налаштування завжди є глобальним",
 	"globalprefs-error-header": "Помилка",
 	"globalprefs-notglobal": "Ваш обліковий запис не є глобальним обліковим записом і не може встановити глобальні налаштування.",
 	"globalpreferences": "Глобальні налаштування",
