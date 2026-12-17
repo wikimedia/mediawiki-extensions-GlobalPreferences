@@ -1,10 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Seipinne"
+			"Seipinne",
+			"Yupik"
 		]
 	},
 	"globalprefs-error-header": "Feilâ",
+	"globalpreferences": "Systeemvijđosâš asâttâsah",
 	"globalprefs-info-label": "Globaaleh asâttâsah:",
 	"globalprefs-info-link": "Miärušt tuu systeemvijđosâš asâttâsâid"
 }
