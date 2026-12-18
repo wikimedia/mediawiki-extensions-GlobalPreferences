@@ -1,11 +1,22 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"globalprefs-desc": "ورتݨ آلیاں کوں عالمی ترجیحاں جُڑݨ ݙیندا ہے",
+	"globalprefs-set-local-exception": "ایں [[Special:GlobalPreferences#$1|عالمی ترجیح]] کیتے مقامی استثنا جُڑو۔",
+	"globalprefs-has-local-exception": "ایں عالمی ترجیح دا [[Special:Preferences#$1|ایں وکی تے مقامی استثنا]] ہے۔",
+	"tooltip-globalprefs-check-label": "ایہ ترتیب عالمی بݨاؤ",
 	"globalprefs-error-header": "نقص",
+	"globalprefs-notglobal": "تہاݙا کھاتہ عالمی کھاتہ کائنی تے عالمی ترجیحاں جُڑ کائنی سڳدا۔",
 	"globalpreferences": "عالمی ترڄیحاں",
 	"globalprefs-info-label": "عالمی ترجیحاں:",
-	"globalprefs-select-all": "سبھ چݨو"
+	"globalprefs-info-link": "اپݨیاں عالمی ترجیحاں جُڑو",
+	"globalprefs-info-help": "عالمی ترجیحاں ورقے دے ذریعے جُڑیاں ترجیحاں ساریاں وکیاں تے لاگو تھیسن۔",
+	"globalprefs-reset-intro": "تساں ایہ ورقہ ساریاں وکیاں تے ساریاں عالمی ترجیحاں بند کرݨ تے اپݨیاں مقامی ترجیحاں تے واپس ون٘ڄݨ کیتے ورت سڳدو۔ ایہ کہیں مقامی وکی ترجیحاں تے اثر کائنی پائیندا۔ ایہ واپس کائنی کیتا ون٘ڄ سڳدا۔",
+	"globalprefs-restoreprefs": "ساریاں عالمی ترجیحاں ہٹاؤ (سارے حصیاں وچ)",
+	"globalprefs-select-all": "سبھ چݨو",
+	"globalprefs-col-header": "ہیٹھ اختیارات عالمی تھیوݨ کیتے چݨو"
 }
