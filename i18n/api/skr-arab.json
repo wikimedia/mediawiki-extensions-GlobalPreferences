@@ -1,0 +1,32 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-globalpreferences-summary": "موجودہ صارف دیاں عالمی ترجیحات بدلو۔",
+	"apihelp-globalpreferences-extended-description": "صرف موجودہ وکی کیتے درج ترجیحات مقامی طور تے بدلیاں ونڄ سڳدیاں ہن۔",
+	"apihelp-globalpreferences-param-reset": "عالمی ترجیحات ری سیٹ کرو۔ ساریاں، یا <code>resetkinds</code> پیرامیٹر دی قدر تے منحصر، عالمی ترجیحات دیاں کجھ قسماں کُوں ہٹا ݙیو اتے ایہناں کُوں مزید عالمی کائنی رکھو۔ہ صارف دی فہرست مٹا ݙیو۔",
+	"apihelp-globalpreferences-param-resetkinds": "ری سیٹ کرݨ آلیاں ترجیحات دیاں قسماں دی فہرست جݙاں <var>reset</var> آپشن مقرر ہووے۔",
+	"apihelp-globalpreferences-param-change": "تبدیلیاں دی فہرست، name=value دی صورت وچ (مثال دے طور تے skin=vector)۔ جے کوئی قدر نہ ݙتی ونڄے (برابر دا نشان وی کائنی)، مثال دے طور تے preferencename|otherpreference|...، تاں ترجیح کُوں غیر عالمی بݨا ݙتا ویسی۔ جے ݙتی گئی کہیں قدر وچ عمودی لکیر والا حرف (<kbd>|</kbd>) شامل ہووے، تاں درست کم کیتے [[Special:ApiHelp/main#main/datatypes|متبادل کئی قدراں آلا وکھ کرݨ آلا]] ورتو۔",
+	"apihelp-globalpreferences-param-optionname": "اوں ترجیح دا ناں جینکوں <var>optionvalue</var> ولوں ݙتی ڳئی قدر تے مقرر کرݨا ہے۔",
+	"apihelp-globalpreferences-param-optionvalue": "<var>optionname</var> ولوں بیان کیتی ڳئی ترجیح دی قدر۔",
+	"apihelp-globalpreferences-example-reset-one": "ہک ترجیح کوں غیر عالمی بݨاؤ۔",
+	"apihelp-globalpreferences-example-reset": "ساریاں ترجیحات غیر عالمی بݨاؤ۔",
+	"apihelp-globalpreferences-example-change": "<kbd>skin</kbd> تے <kbd>hideminor</kbd> ترجیحات بدلو۔",
+	"apihelp-query+globalpreferences-summary": "موجودہ صارف کیتے عالمی ترجیحات گھنو۔",
+	"apihelp-query+globalpreferences-extended-description": "عالمی ترجیحات تے انہاں دے مقامی اوور رائڈز ݙوہیں گھدے ونڄ سڳدن۔",
+	"apihelp-query+globalpreferences-param-prop": "کیرھیاں ترجیحات شامل کرݨیاں ہن:",
+	"apihelp-query+globalpreferences-paramvalue-prop-preferences": "عالمی ترجیحات۔",
+	"apihelp-query+globalpreferences-paramvalue-prop-localoverrides": "عالمی ترجیحات کیتے مقامی اوور رائڈز۔",
+	"apierror-globalpreferences-notglobalized": "موجودہ صارف عالمی کائنی۔",
+	"apihelp-globalpreferenceoverrides-summary": "موجودہ صارف کیتے عالمی ترجیحات دے مقامی اوور رائڈز بدلو۔",
+	"apihelp-globalpreferenceoverrides-extended-description": "متاثر ترجیحات کیتے عالمی قدراں نظر انداز کیتیاں ویسن۔",
+	"apihelp-globalpreferenceoverrides-param-reset": "مقامی اوور رائیڈ ری سیٹ کرو۔ سارے، یا <code>resetkinds</code> پیرامیٹر دی قدر تے منحصر، مقامی اوور رائیڈ دیاں کجھ قسماں کُوں ہٹا ݙیو اتے ایہناں کُوں دوبارہ عالمی بݨا ݙیو۔",
+	"apihelp-globalpreferenceoverrides-param-resetkinds": "ری سیٹ کرݨ آلے اوور رائڈز دیاں قسماں دی فہرست جݙاں <var>reset</var> آپشن مقرر ہووے۔",
+	"apihelp-globalpreferenceoverrides-param-change": "تبدیلیاں دی فہرست، name=value دی صورت وچ (مثال دے طور تے skin=vector)۔ جے کوئی قدر نہ ݙتی ونڄے (برابر دا نشان وی کائنی)، مثال دے طور تے preferencename|otherpreference|...، تاں اوور رائیڈ ہٹا ݙتا ویسی۔ جے ݙتی گئی کہیں قدر وچ عمودی لکیر والا حرف (<kbd>|</kbd>) شامل ہووے، تاں درست کم کیتے [[Special:ApiHelp/main#main/datatypes|متبادل کئی قدراں آلا وکھ کرݨ آلا]] ورتو۔",
+	"apihelp-globalpreferenceoverrides-param-optionname": "اوں اوور رائڈ دا ناں جینکوں <var>optionvalue</var> ولوں ݙتی ڳئی قدر تے مقرر کرݨا ہے۔",
+	"apihelp-globalpreferenceoverrides-param-optionvalue": "<var>optionname</var> ولوں بیان کیتے ڳئے اوور رائڈ دی قدر۔",
+	"apihelp-globalpreferenceoverrides-example-reset": "سارے مقامی اوور رائڈز ہٹاؤ۔",
+	"apihelp-globalpreferenceoverrides-example-change": "<kbd>skin</kbd> تے <kbd>hideminor</kbd> ترجیحات کیتے اوور رائڈز مقرر کرو یا بدلو۔"
+}
